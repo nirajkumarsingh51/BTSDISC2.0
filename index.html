@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTS DISC 2.0 - Cafe • Restaurant • Disco • Banquet</title>
+    <meta name="description" content="BTS DISC 2.0 - Patna's premier disco, cafe, restaurant & banquet venue. Experience the finest North Indian cuisine with amazing party atmosphere.">
+    <meta name="theme-color" content="#FF1493">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="data:application/json;base64,eyJuYW1lIjoiQlRTIERJU0MgMi4wIC0gQ2FmZSwgUmVzdGF1cmFudCAmIERpc2NvIiwic2hvcnRfbmFtZSI6IkJUUyBESVNDIDIuMCIsImRlc2NyaXB0aW9uIjoiUGF0bmEncyBwcmVtaWVyIGRpc2NvLCBjYWZlLCByZXN0YXVyYW50ICYgYmFucXVldCB2ZW51ZSIsInRoZW1lX2NvbG9yIjoiI0ZGMTQ5MyIsImJhY2tncm91bmRfY29sb3IiOiIjMWEwMDMzIiwiZGlzcGxheSI6InN0YW5kYWxvbmUiLCJvcmllbnRhdGlvbiI6InBvcnRyYWl0LXByaW1hcnkiLCJzdGFydF91cmwiOiIvIiwic2NvcGUiOiIvIiwiY2F0ZWdvcmllcyI6WyJmb29kIiwiZW50ZXJ0YWlubWVudCIsIm5pZ2h0bGlmZSJdLCJpY29ucyI6W3sic3JjIjoiZGF0YTppbWFnZS9zdmcreG1sO2Jhc2U2NCxQSE4yWnlCNGJXeHVjejBpYUhSMGNEb3ZMM2QzZHk1M015NXZjbWN2TWpBd01DOXpkbWNpSUhkcFpIUm9QU0l4T1RKY0lpQm9aV2xuYUhROUlqRTVNbmRpUGp4eVpXTjBJSGc5SWpSY0lpQjVQU0kwWENJaWQybGtkR2c5SWpFNE5HRmNJaUJvWldsbmFIUTlJakUwTkdGY0lpQm1hV3hzUFNJalJrWXhORGt6SWk4K1BDOXpkbWMrIiwic2l6ZXMiOiIxOTJ4MTkyIiwidHlwZSI6ImltYWdlL3N2Zyt4bWwiLCJwdXJwb3NlIjoibWFza2FibGUgYW55In0seyJzcmMiOiJkYXRhOmltYWdlL3N2Zyt4bWw7YmFzZTY0LFBITjJaeUI0Yld4dWN6MGlhSFIwY0RvdkwzZDNkeTUzTXk1dmNtY3ZNakF3TUM5emRtY2lJSGRwWkhSb1BTSTFNVEpjSWlCb1pXbG5hSFE5SWpVeE1tZGNQanh5WldOMElIZzlJamhkYWlCNVBTSTRXbVJhSUhkcFpIUm9QU0kwT1RaY2FpQm9aV2xuYUhROUlqUXpObHdaYlFjSUdabGJHdzlJaU5HUmpGRU9Ua2pZaTgrUEM5emRtYytJaTRpSWlkaWZtVnpJam9pTlRFeU5EWXhNaUlzSW5SNWNHVmNJam9pYVcxaFoyVXZjM1puSXlyNGJXeGNJaXc6OL5QBKWQqMedwSWUiSsZ8ld8k8lbTadVXsQvE3UnFx7z8AwFuhdz"]}]}">
+    
+    <!-- Icons -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNGRjE0OTMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI4Ii8+PHBhdGggZD0ibTEyIDItNCAzIDYgNi02LTYgMy0zWiIvPjwvc3ZnPg==">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="nav__brand">
+                    <a href="#home" class="brand-logo" style="text-decoration: none; color: inherit;">
+                        <div class="neon-logo">🎧🍽️</div>
+                        <div class="brand-text">
+                            <h1 class="nav__brand-title">BTS DISC 2.0</h1>
+                            <p class="nav__brand-subtitle">Cafe • Restaurant • Disco • Banquet</p>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="nav__menu" id="nav-menu">
+                    <ul class="nav__list">
+                        <li class="nav__item">
+                            <a href="#home" class="nav__link active" data-section="home">Home</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#menu" class="nav__link" data-section="menu">Menu</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#gallery" class="nav__link" data-section="gallery">Gallery</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#reviews" class="nav__link" data-section="reviews">Reviews</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#contact" class="nav__link" data-section="contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="nav__actions">
+                    <button class="btn btn--primary btn--sm install-btn hidden" id="install-btn">
+                        Install App
+                    </button>
+                    <button class="cart-btn" id="cart-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="m1 1 4 4 14 0 2 13-16 0"></path>
+                        </svg>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </button>
+                    <button class="nav__toggle" id="nav-toggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero__bg"></div>
+        <div class="hero__content">
+            <div class="container">
+                <div class="hero__text">
+                    <h1 class="hero__title neon-text">Welcome to BTS DISC 2.0</h1>
+                    <p class="hero__subtitle">Experience Patna's Premier Disco, Restaurant & Party Venue</p>
+                    <p class="hero__description">North Indian Cuisine • Live DJ • Dance Floor • Banquet Services</p>
+                    <p class="hero__location">📍 Dinkar Golambar, Patna</p>
+                    <div class="hero__actions">
+                        <a href="#menu" class="btn btn--primary btn--lg neon-btn">Order Now</a>
+                        <a href="#gallery" class="btn btn--outline btn--lg">View Gallery</a>
+                    </div>
+                    <div class="hero__features">
+                        <div class="feature-item">🎵 Live DJ</div>
+                        <div class="feature-item">🕺 Dance Floor</div>
+                        <div class="feature-item">🎉 Party Venue</div>
+                        <div class="feature-item">🍽️ Restaurant</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title neon-text">Our Gallery</h2>
+                <p class="section-subtitle">Discover our amazing ambiance, delicious food, and vibrant party atmosphere</p>
+            </div>
+            
+            <div class="gallery-filters">
+                <button class="filter-btn active neon-btn-outline" data-filter="all">All</button>
+                <button class="filter-btn neon-btn-outline" data-filter="interior">Interior</button>
+                <button class="filter-btn neon-btn-outline" data-filter="food">Food</button>
+                <button class="filter-btn neon-btn-outline" data-filter="events">Events</button>
+                <button class="filter-btn neon-btn-outline" data-filter="dining">Dining</button>
+            </div>
+            
+            <div class="gallery-grid" id="gallery-grid">
+                <!-- Gallery items will be loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurant Services -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title neon-text">Our Services</h2>
+                <p class="section-subtitle">Everything you need for the perfect celebration</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🍽️</div>
+                    <h3>Restaurant & Dining</h3>
+                    <p>Authentic North Indian cuisine served in a modern ambiance</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎵</div>
+                    <h3>Live DJ & Music</h3>
+                    <p>Professional DJ setup with dance floor and party lighting</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎉</div>
+                    <h3>Birthday Celebrations</h3>
+                    <p>Special arrangements for birthdays and anniversary parties</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏛️</div>
+                    <h3>Banquet Services</h3>
+                    <p>Complete banquet solutions for corporate and family events</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💨</div>
+                    <h3>Hookah Bar</h3>
+                    <p>Premium hookah with various flavors in a relaxing environment</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👨‍👩‍👧‍👦</div>
+                    <h3>Family Dining</h3>
+                    <p>Family-friendly atmosphere with comfortable seating arrangements</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title neon-text">Our Menu</h2>
+                <p class="section-subtitle">Discover our mouth-watering North Indian dishes</p>
+            </div>
+            
+            <div class="menu-filters">
+                <button class="menu-filter active neon-btn-outline" data-category="all">All Items</button>
+                <button class="menu-filter neon-btn-outline" data-category="starters">Starters</button>
+                <button class="menu-filter neon-btn-outline" data-category="mainCourse">Main Course</button>
+                <button class="menu-filter neon-btn-outline" data-category="drinks">Drinks & Hookah</button>
+                <button class="menu-filter neon-btn-outline" data-category="desserts">Desserts</button>
+            </div>
+            
+            <div class="search-bar">
+                <input type="text" id="menu-search" placeholder="Search menu items..." class="form-control">
+            </div>
+            
+            <div class="menu-grid" id="menu-grid">
+                <!-- Menu items will be loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Google Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title neon-text">Customer Reviews</h2>
+                <div class="reviews-rating">
+                    <div class="rating-score">
+                        <span class="rating-number neon-text">4.6</span>
+                        <div class="stars">
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star half">★</span>
+                        </div>
+                        <span class="rating-count">Based on 127+ reviews</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="reviews-grid" id="reviews-grid">
+                <!-- Reviews will be loaded by JavaScript -->
+            </div>
+            
+            <button class="btn btn--outline neon-btn-outline" id="load-more-reviews">Load More Reviews</button>
+        </div>
+    </section>
+
+    <!-- Restaurant Info Section -->
+    <section class="restaurant-info" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title neon-text">About BTS DISC 2.0</h2>
+                <p class="section-subtitle">Patna's premier destination for dining, dancing, and celebrations</p>
+            </div>
+            
+            <div class="restaurant-details">
+                <div class="restaurant-details__content">
+                    <div class="info-card neon-card">
+                        <h3>📍 Location & Address</h3>
+                        <p><strong>BTS DISC 2.0</strong></p>
+                        <p>3rd Floor, Chhavinath Complex<br>
+                        Dinkar Golambar, above V2 Retail<br>
+                        Dujra Diara, Patna, Bihar 800016</p>
+                        <a href="https://www.google.com/search?sca_esv=1ab80d3e8e62071f&cs=0&output=search&kgmid=/g/11xddtz_1q&q=BTS+DISC+2.0+-+Disco,+Cafe,+Restaurant+%26+Banquet&shndl=30&source=sh/x/kp/local/m1/1&kgs=46557f1620f42c0a&shem=shrtsdl&utm_source=shrtsdl,sh/x/kp/local/m1/1" 
+                           target="_blank" class="btn btn--primary btn--sm neon-btn">Get Directions</a>
+                    </div>
+                    
+                    <div class="info-card neon-card">
+                        <h3>🕐 Operating Hours</h3>
+                        <p><strong>Monday – Sunday</strong></p>
+                        <p>11:30 AM – 11:30 PM</p>
+                        <p class="special-note">*Hours might differ on Gandhi Jayanti</p>
+                        <div class="contact-buttons">
+                            <a href="tel:+918709170818" class="btn btn--primary btn--sm neon-btn">Call Now</a>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card neon-card">
+                        <h3>📞 Contact Details</h3>
+                        <p><strong>Phone:</strong> +91-8709170818</p>
+                        <p><strong>Phone:</strong> +91-9471474547</p>
+                        <p><strong>Email:</strong> info@btsdisc2.com</p>
+                        <div class="specialties">
+                            <h4>Our Specialties:</h4>
+                            <ul>
+                                <li>🍛 North Indian Cuisine</li>
+                                <li>🎪 Party Venue</li>
+                                <li>👨‍👩‍👧‍👦 Family Dining</li>
+                                <li>🏢 Corporate Events</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title neon-text">Get In Touch</h2>
+                <p class="section-subtitle">Book your table or event with us</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item neon-card">
+                        <h4>📞 Call Us</h4>
+                        <p>+91-8709170818</p>
+                        <p>+91-9471474547</p>
+                    </div>
+                    <div class="contact-item neon-card">
+                        <h4>📧 Email Us</h4>
+                        <p>info@btsdisc2.com</p>
+                    </div>
+                    <div class="contact-item neon-card">
+                        <h4>📍 Visit Us</h4>
+                        <p>3rd Floor, Chhavinath Complex<br>
+                        Dinkar Golambar, Patna 800016</p>
+                    </div>
+                </div>
+                
+                <div class="contact-form neon-card">
+                    <h4>Send us a message</h4>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full-width neon-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Order</h3>
+            <button class="cart-close" id="cart-close">×</button>
+        </div>
+        
+        <div class="cart-items" id="cart-items">
+            <div class="empty-cart">
+                <p>Your cart is empty</p>
+                <p>Add some delicious items!</p>
+            </div>
+        </div>
+        
+        <div class="cart-summary" id="cart-summary">
+            <!-- Cart summary will be populated by JavaScript -->
+        </div>
+        
+        <div class="cart-actions">
+            <button class="btn btn--primary btn--full-width neon-btn" id="checkout-btn" disabled>
+                Proceed to Checkout
+            </button>
+        </div>
+    </div>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <!-- Billing Modal -->
+    <div class="modal" id="billing-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Bill Invoice</h3>
+                <button class="modal-close" id="billing-close">×</button>
+            </div>
+            
+            <div class="modal-body">
+                <div class="receipt print-area" id="receipt">
+                    <!-- Receipt content will be generated by JavaScript -->
+                </div>
+            </div>
+            
+            <div class="modal-footer no-print">
+                <button class="btn btn--outline neon-btn-outline" id="print-bill">Print Bill</button>
+                <button class="btn btn--primary neon-btn" id="place-order">Place Order</button>
+                <button class="btn btn--secondary" id="continue-shopping">Continue Shopping</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Overlay -->
+    <div class="modal-overlay" id="modal-overlay"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <div class="neon-logo">🎧🍽️</div>
+                        <h4>BTS DISC 2.0</h4>
+                    </div>
+                    <p>Patna's premier disco, cafe, restaurant & banquet venue for authentic North Indian cuisine and amazing party atmosphere.</p>
+                    <div class="social-links">
+                        <a href="#" target="_blank">Facebook</a>
+                        <a href="#" target="_blank">Instagram</a>
+                        <a href="#" target="_blank">Twitter</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li>Restaurant & Dining</li>
+                        <li>Disco & Party Venue</li>
+                        <li>Birthday Celebrations</li>
+                        <li>Banquet Services</li>
+                        <li>Hookah Bar</li>
+                        <li>Live DJ & Music</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📞 +91-8709170818</p>
+                    <p>📞 +91-9471474547</p>
+                    <p>📧 info@btsdisc2.com</p>
+                    <p>🕐 11:30 AM - 11:30 PM Daily</p>
+                    <p>📍 Dinkar Golambar, Patna</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Niraj Kr Singh. All rights reserved. <br> Visit: <a href="https://nirajkrsingh.vercel.app/" target="_blank">https://nirajkrsingh.vercel.app/</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Loading Spinner -->
+    <div class="loading-spinner hidden" id="loading">
+        <div class="spinner neon-spinner"></div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Offline Banner -->
+    <div class="offline-banner hidden" id="offline-banner">
+        <p>You're offline. Some features may not work properly.</p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
